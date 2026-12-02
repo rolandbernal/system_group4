@@ -19,3 +19,6 @@
 | **Menu Catalog Page** |  |
 | **Dinner Suggestion Page** |  |
 | **Food Favorite Page** | NOYNAY, AARON JESS|
+
+to install:
+git clone https://github.com/rolandbernal/system_group4.git
