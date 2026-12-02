@@ -17,10 +17,10 @@ Cafeteria Menu Catalog &amp; Diner Suggestion
 
 **Members Roles** 
 
-| **Dashboard Page** | ___ |
+| **Dashboard Page** |  |
 | ----------- | ----------- |
-| **Menu Catalog Page** | ___ |
+| **Menu Catalog Page** |  |
 | ----------- | ----------- |
-| **Dinner Suggestion Page** | ___ |
+| **Dinner Suggestion Page** |  |
 | ----------- | ----------- |
-| **Food Favorite Page** | ___ |
+| **Food Favorite Page** | |
