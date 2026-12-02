@@ -16,7 +16,7 @@
 **Members Roles** 
 | **Dashboard Page** | BERBON, PAOLO |
 | ----------- | ----------- |
-| **Menu Catalog Page** |  |
+| **Menu Catalog Page** | GARDE, CIAN HARLLEM |
 | **Dinner Suggestion Page** | ODTOHAN, RENEIL |
 | **Food Favorite Page** | NOYNAY, AARON JESS|
 
