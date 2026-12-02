@@ -20,5 +20,6 @@
 | **Dinner Suggestion Page** | ODTOHAN, RENEIL |
 | **Food Favorite Page** | NOYNAY, AARON JESS|
 
-**to install:
+| **to install:** |
+|-----------------|
 git clone https://github.com/rolandbernal/system_group4.git
