@@ -16,11 +16,11 @@ Cafeteria Menu Catalog &amp; Diner Suggestion
 
 
 | **Members Roles** |
-| ---------|-------- |
+| ---------|--------|
 | **Dashboard Page |  |
-| ---------|-------- |
+| ---------|--------|
 | **Menu Catalog Page | |
-| -------- |-------- | 
+| -------- |--------| 
 | **Dinner Suggestion Page | |
-| -------- | ------- |
+| -------- |-------|
 | **Food Favorite Page | |
