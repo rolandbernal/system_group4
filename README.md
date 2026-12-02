@@ -15,12 +15,12 @@ Cafeteria Menu Catalog &amp; Diner Suggestion
 | **DATABASE**| MongoDb |
 
 
-| **Members Roles** |
+**Members Roles** 
 | ----------- | ----------- |
-| **Dashboard Page | ___ |
+| **Dashboard Page** | ___ |
 | ----------- | ----------- |
-| **Menu Catalog Page | ___ |
+| **Menu Catalog Page** | ___ |
 | ----------- | ----------- |
-| **Dinner Suggestion Page | ___ |
+| **Dinner Suggestion Page** | ___ |
 | ----------- | ----------- |
-| **Food Favorite Page | ___ |
+| **Food Favorite Page** | ___ |
