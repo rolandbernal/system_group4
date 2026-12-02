@@ -17,8 +17,6 @@ Cafeteria Menu Catalog &amp; Diner Suggestion
 
 **Members Roles** 
 
-
-| ----------- | ----------- |
 | **Dashboard Page** | ___ |
 | ----------- | ----------- |
 | **Menu Catalog Page** | ___ |
