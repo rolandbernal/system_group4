@@ -1,5 +1,3 @@
-# system_group4
-Cafeteria Menu Catalog &amp; Diner Suggestion
 
 ## 04 CAFETERIA MENU CATALOG & DINER SUGGESTION
 
