@@ -14,7 +14,7 @@
 
 
 **Members Roles** 
-| **Dashboard Page** |  |
+| **Dashboard Page** | BERBON, PAOLO |
 | ----------- | ----------- |
 | **Menu Catalog Page** |  |
 | **Dinner Suggestion Page** | ODTOHAN, RENEIL |
