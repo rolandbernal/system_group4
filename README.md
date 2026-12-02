@@ -20,7 +20,5 @@ Cafeteria Menu Catalog &amp; Diner Suggestion
 | **Dashboard Page** |  |
 | ----------- | ----------- |
 | **Menu Catalog Page** |  |
-| ----------- | ----------- |
 | **Dinner Suggestion Page** |  |
-| ----------- | ----------- |
 | **Food Favorite Page** | |
