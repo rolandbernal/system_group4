@@ -10,5 +10,5 @@ Cafeteria Menu Catalog &amp; Diner Suggestion
 5. ODTOHAN, RENEIL
 
 
-|LANGUAGE| C#|
-|DATABASE| MongoDb|
+| LANGUAGE| C# |
+| DATABASE| MongoDb |
