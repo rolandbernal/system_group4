@@ -18,4 +18,4 @@
 | ----------- | ----------- |
 | **Menu Catalog Page** |  |
 | **Dinner Suggestion Page** |  |
-| **Food Favorite Page** | |
+| **Food Favorite Page** | NOYNAY, AARON JESS|
